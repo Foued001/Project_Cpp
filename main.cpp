@@ -38,5 +38,5 @@ int main() {
     } catch (const invalid_argument& e) {
         cout << "Erreur : " << e.what() << endl;
     }
-    return 0;
+    return 0 ;
 }
